@@ -12,7 +12,20 @@ A local secrets broker for AI agents. It checks owner-signed grants before passi
 
 ## Why I built it
 
-I wanted scheduled agent jobs to call APIs without putting credentials in prompts, logs or configuration files. I designed dawgkey so I could review and sign a grant once, then see which jobs used it. I directed the design and security controls, with help from AI coding assistants including Codex for implementation and Claude Code for review.
+I wanted scheduled agent jobs to call APIs without putting credentials in prompts, logs or configuration files. I designed dawgkey so I could review and sign a grant once, then see which jobs used it. I directed the design and security controls.
+
+## How I build with AI
+
+I don't build with one coding assistant. I combine and orchestrate several: Claude Code, Codex, Gemini through Antigravity, Grok, and local Qwen and Inkling 2 Mini models that I run on my own Mac mini. On this project that meant code written with one provider's model was reviewed by a model from a different provider.
+
+Tools that worked on dawgkey:
+
+- Claude (Fable 5.1) co-wrote the original v0.1.0 build: the age store, signed grants, the use path, the money rule, requests, DPAPI handling, unlock slots and the README, plus the fixes from both security review rounds.
+- Codex reviewed that build as an adversarial reviewer from a different provider. Its first pass returned 21 findings and STOP, and a second pass found 12 more. The fixes landed before the project moved on.
+- Codex later co-wrote the v1 machine API (the JSON subprocess API and its tests) and ran a source-only audit of the desktop integration.
+- Claude Code reviewed the Codex-written machine API after it was committed, building from an archive copy so the repository was not touched.
+
+This portfolio copy was prepared by Codex, independently reviewed by Gemini through Antigravity, and orchestrated and leak-screened by Claude Code, with me directing and approving.
 
 ## Architecture
 
