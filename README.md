@@ -124,3 +124,7 @@ dawgkey/
 |-- REFLECTION.md
 `-- SECURITY.md
 ```
+
+## License
+
+MIT. See [LICENSE](LICENSE).

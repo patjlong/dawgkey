@@ -3,7 +3,7 @@ name = "dawgkey"
 version = "0.1.0"
 edition = "2021"
 description = "A local secrets broker for AI agents with age encryption, signed policies, and audited command execution."
-license = "UNLICENSED"
+license = "MIT"
 publish = false
 
 [lib]
