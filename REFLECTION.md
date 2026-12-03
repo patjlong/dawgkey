@@ -23,3 +23,10 @@ I am a business information systems student without a computer science degree, a
 ## What I'd do differently
 
 I would initialize both machines and migrate old plaintext files before considering the broker active.
+
+## Skills applied
+
+- I used Rust, Cargo, Serde and integration tests to expose the same local store through a CLI and versioned JSON subprocess API.
+- I combined age X25519 recipients for device access with P-256 signatures for policy changes and SHA-256 digests to bind policy to ciphertext.
+- I worked with Windows DPAPI, macOS Keychain and additional owner unlock slots to keep agent execution and policy signing on separate unlock paths.
+- I tested denial paths for modified records, changed ciphertext and restored older policies. I also tested that the child receives the intended value and that broker audit records omit it.
